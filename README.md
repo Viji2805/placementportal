@@ -31,12 +31,37 @@ placementportal/
 1. Clone the repository:
 git clone https://github.com/Viji2805/placementportal.git
 2. Open the project in IntelliJ IDEA or Eclipse.
-3. Configure the database connection if required.
+3. Configure the database connection if required. 
 4. Install Maven dependencies.
 5. Run the application.
 ## 👨‍💻 Author
 GitHub: [Viji2805](https://github.com/Viji2805)
 
----
+## Tech Stack
+
+- Java
+- Spring Boot
+- MySQL
+- Spring Data JPA
+- Maven
+- Eclipse IDE
+
+## Project Status
+
+Backend development is in progress. Frontend development is not yet implemented.
+
+## Contributing
+
+Contributions from developers around the world are welcome!
+
+Areas where contributions are welcome:
+- Backend API development
+- Student management
+- Resume management
+- Database improvements
+- API testing
+- Frontend development (future scope)
+
+Please read CONTRIBUTING.md before submitting a Pull Request.
 
 ⭐ If you find this project useful, consider giving it a star!
